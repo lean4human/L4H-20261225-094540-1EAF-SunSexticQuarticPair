@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EAF-SunSexticQuarticPair",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8",
+      "source": {
+        "revision": "5993383be0c1741e518650125002cf5984092779",
+        "path": "README.md",
+        "sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line eleven, Conjecture four, first part.",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $n$, does each of the following equations have a solution in nonnegative integers $x,y,z,w$? The two solutions may be different.\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$",
+          "title": "Two universal sums involving a sixth power and a weighted fourth power",
+          "value": "The two equations ask how a change in both square weights affects universal representation."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，下列两个方程是否各有一组非负整数解 $x,y,z,w$？两个方程可以取不同的解。\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$",
+          "title": "六次幂和加权四次幂的两种表示式能否各自表示所有非负整数",
+          "value": "两个方程考察两项平方的权重改变后能否仍表示所有非负整数。"
+        }
+      }
+    }
+  }
 }
