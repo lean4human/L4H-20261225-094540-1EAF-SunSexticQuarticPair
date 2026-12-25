@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8",
-      "source": {
-        "revision": "5993383be0c1741e518650125002cf5984092779",
-        "path": "README.md",
-        "sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line eleven, Conjecture four, first part.",
-        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
-      },
       "reading": {
         "en": {
           "statement": "For every nonnegative integer $n$, does each of the following equations have a solution in nonnegative integers $x,y,z,w$? The two solutions may be different.\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$",
@@ -35,7 +23,43 @@
           "title": "六次幂和加权四次幂的两种表示式能否各自表示所有非负整数",
           "value": "两个方程考察两项平方的权重改变后能否仍表示所有非负整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+        "correspondence": {
+          "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. For each possible function the equation has its own existential quantifier. The two universal assertions are conjoined.",
+          "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+          "hypotheses": "An explicitly listed form and any nonnegative integer.",
+          "reviewer": "site-review-HuuoVHbUZK5S3cUZLiWiW060ZvhuR0XkTVF1pMhmL_Y",
+          "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+          "source_statement": "For every nonnegative integer $n$, does each of the following equations have a solution in nonnegative integers $x,y,z,w$? The two solutions may be different.\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+        "evidence": {
+          "audit_sha256": "49810188ec83889ec7c492e883b033e3cdee2e80b1c2e820cdd731ef72c923fe",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c5e8c8af0d0e4eb35b581ca459898f1686a0ace26838f5f60f8d57c797744dd6"
+        },
+        "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+        "preparer": "site-publication-5993383be0c1741e518650125002cf5984092779",
+        "reviewer": "site-review-HuuoVHbUZK5S3cUZLiWiW060ZvhuR0XkTVF1pMhmL_Y",
+        "source_sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
+        "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line eleven, Conjecture four, first part.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+        "revision": "5993383be0c1741e518650125002cf5984092779",
+        "sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648"
+      },
+      "state": "ready",
+      "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8"
     }
   }
 }

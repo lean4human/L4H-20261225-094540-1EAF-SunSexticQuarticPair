@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+      "clause": "inputs",
+      "conclusion": "The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two.",
+      "definitions": "Natural input includes zero and each witness can depend on the input.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural input includes zero and each witness can depend on the input.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each of the two equations has its own universal input and its own existential witness.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line eleven. Natural input includes zero and each witness can depend on the input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+      "clause": "witness",
+      "conclusion": "The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two.",
+      "definitions": "Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each of the two equations has its own universal input and its own existential witness.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line eleven. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+      "clause": "first",
+      "conclusion": "The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two.",
+      "definitions": "The first branch keeps a single outer sixth power and square and weights the inner fourth power by five and square by three.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The first branch keeps a single outer sixth power and square and weights the inner fourth power by five and square by three.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each of the two equations has its own universal input and its own existential witness.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line eleven. The first branch keeps a single outer sixth power and square and weights the inner fourth power by five and square by three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+      "clause": "both",
+      "conclusion": "The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two.",
+      "definitions": "The conjunction gives separate witnesses to the two equations for every input.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The conjunction gives separate witnesses to the two equations for every input.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each of the two equations has its own universal input and its own existential witness.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line eleven. The conjunction gives separate witnesses to the two equations for every input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+      "clause": "second",
+      "conclusion": "The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two.",
+      "definitions": "The second equation retains both outer weights and the different denominator.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The second equation retains both outer weights and the different denominator.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each of the two equations has its own universal input and its own existential witness.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line eleven. The second equation retains both outer weights and the different denominator.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c5e8c8af0d0e4eb35b581ca459898f1686a0ace26838f5f60f8d57c797744dd6",
+  "repository": "lean4human/L4H-20261225-094540-1EAF-SunSexticQuarticPair",
+  "reviewer_operation": "site-review-HuuoVHbUZK5S3cUZLiWiW060ZvhuR0XkTVF1pMhmL_Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against line eleven of the pinned author edition and both translations. Each of the two equations has its own universal input and its own existential witness. The first uses denominator sixteen and inner weights five and three. The second uses denominator sixty and outer weights three and two. The all-zero tuple works in both equations at zero, without requiring a common tuple at other inputs.",
+  "source_digest": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
+  "target_id": "proposition"
+}
