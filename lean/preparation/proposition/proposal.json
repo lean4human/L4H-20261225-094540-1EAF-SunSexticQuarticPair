@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "each n = 0,1,2,...",
+      "id": "inputs",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "witness",
+      "lean_fragment": "∃ x y z w : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^6 + y^2 + (5*z^4 + 3*w^2)/16",
+      "id": "first",
+      "lean_fragment": "16 * n = 16 * (x ^ 6 + y ^ 2) + 5 * z ^ 4 + 3 * w ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If F(x,y,z,w) is",
+      "id": "both",
+      "lean_fragment": "∧\n  (∀ n : Nat, ∃ x y z w : Nat,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3x^6 + 2*y^2 + (11*z^4 + w^2)/60",
+      "id": "second",
+      "lean_fragment": "60 * n = 60 * (3 * x ^ 6 + 2 * y ^ 2) + 11 * z ^ 4 + w ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5993383be0c1741e518650125002cf5984092779",
+  "reading": {
+    "en": {
+      "contribution": "The two equations ask how a change in both square weights affects universal representation.",
+      "credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+      "motivation": "The first equation weights the square inside the fraction. The second weights the square outside.",
+      "statement": "For every nonnegative integer $n$, does each of the following equations have a solution in nonnegative integers $x,y,z,w$? The two solutions may be different.\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$",
+      "title": "Two universal sums involving a sixth power and a weighted fourth power"
+    },
+    "zh": {
+      "contribution": "两个方程考察两项平方的权重改变后能否仍表示所有非负整数。",
+      "credit": "孙智伟在混合幂表示数列的评论中提出这些情形，修订记录保留了各组系数。",
+      "motivation": "第一个方程对分式内的平方加权，第二个对分式外的平方加权。",
+      "statement": "对每个非负整数 $n$，下列两个方程是否各有一组非负整数解 $x,y,z,w$？两个方程可以取不同的解。\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$",
+      "title": "六次幂和加权四次幂的两种表示式能否各自表示所有非负整数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-094540-1EAF-SunSexticQuarticPair",
+  "review_scope": {
+    "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+    "correspondence": {
+      "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. For each possible function the equation has its own existential quantifier. The two universal assertions are conjoined.",
+      "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+      "hypotheses": "An explicitly listed form and any nonnegative integer.",
+      "reviewer": "site-review-HuuoVHbUZK5S3cUZLiWiW060ZvhuR0XkTVF1pMhmL_Y",
+      "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+      "source_statement": "For every nonnegative integer $n$, does each of the following equations have a solution in nonnegative integers $x,y,z,w$? The two solutions may be different.\n$$n=x^6+y^2+\\frac{5z^4+3w^2}{16},$$\n$$n=3x^6+2y^2+\\frac{11z^4+w^2}{60}.$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+    "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+    "preparer": "site-publication-5993383be0c1741e518650125002cf5984092779",
+    "reviewer": "site-review-HuuoVHbUZK5S3cUZLiWiW060ZvhuR0XkTVF1pMhmL_Y",
+    "source_sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
+    "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line eleven, Conjecture four, first part.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+    "revision": "5993383be0c1741e518650125002cf5984092779",
+    "sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648"
+  },
+  "source_digest": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648",
+  "sources": {
+    "README.md": {
+      "sha256": "ebeec19ae1f45bc15626c736af648053bddb4ff8770ffe872f9c266397425648"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef wishpool_target_prop : Prop :=\n  (∀ n : Nat, ∃ x y z w : Nat,\n    16 * n = 16 * (x ^ 6 + y ^ 2) + 5 * z ^ 4 + 3 * w ^ 2) ∧\n  (∀ n : Nat, ∃ x y z w : Nat,\n    60 * n = 60 * (3 * x ^ 6 + 2 * y ^ 2) + 11 * z ^ 4 + w ^ 2)\n",
+    "state": "preparing",
+    "target_digest": "5d9a50ec64fe49b24c57c331a05033e5a62a6c69ba2074f646d61a0af73deca8"
+  },
+  "target_id": "proposition"
+}
